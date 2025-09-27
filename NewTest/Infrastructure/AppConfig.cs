@@ -2,5 +2,9 @@
 {
     public class AppConfig
     {
+       public AppConfig() 
+       {
+            Console.WriteLine("Her");
+       }
     }
 }
